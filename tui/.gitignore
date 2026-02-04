@@ -1,0 +1,9 @@
+# Ignore build outputs created by the installer
+build/
+
+# Ignore local binary if created at repository root for any reason
+tcgplayer-tui
+
+# Keep editor and OS files out
+.DS_Store
+*.swp
